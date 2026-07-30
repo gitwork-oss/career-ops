@@ -1,3 +1,5 @@
+> **Gitwork fork.** This repository is a fork of [santifer/career-ops](https://github.com/santifer/career-ops) (MIT) for Gitwork Pro managed runtimes. Upstream: https://github.com/santifer/career-ops. Maintained by [gitwork-oss](https://github.com/gitwork-oss). Not affiliated with or endorsed by the upstream project.
+
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/wordmark-dark.svg"><img src="docs/wordmark-light.svg" alt="career-ops" width="250" height="56"></picture></p>
 
 <div align="center">
